@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Data Pribadi</title>
+</head>
+<body>
+    <h2>Form Isian Data Pribadi</h2>
+    <form action="#" method="post">
+        <label for="nama">Nama Lengkap:</label><br>
+        <input type="text" id="nama" name="nama" required><br><br>
+		
+		<label for="alamat">Alamat:</label><br>
+        <textarea id="alamat" name="alamat" rows="4" cols="30" required></textarea><br><br>
+		
+		<label for="tempat lahir">Tempat Lahir:</label><br>
+        <input type="text" id="tempat lahir" name="tempat lahir" required><br><br>
+
+        <label for="ttl">Tanggal Lahir:</label><br>
+        <input type="date" id="ttl" name="ttl" required><br><br>
+
+        <label>Jenis Kelamin:</label><br>
+        <input type="radio" id="pria" name="gender" value="Pria">
+        <label for="pria">Pria</label>
+        <input type="radio" id="wanita" name="gender" value="Wanita">
+        <label for="wanita">Wanita</label><br><br>
+
+		<label>Agama:</label><br>
+        <input type="radio" id="islam" name="agama" value="Islam">
+        <label for="islam">Islam</label>
+        <input type="radio" id="kristen" name="agama" value="Kristen">
+        <label for="kristen">Kristen</label><br><br>
+		<input type="radio" id="katolik" name="agama" value="Katolik">
+        <label for="katolik">Katolik</label>
+        <input type="radio" id="budha" name="agama" value="Budha">
+        <label for="budha">Budha</label><br><br>
+		<input type="radio" id="hindu" name="agama" value="Hindu">
+        <label for="hindu">Hindu</label>
+        <input type="radio" id="konghucu" name="agama" value="Konghucu">
+        <label for="konghucu">Konghucu</label><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

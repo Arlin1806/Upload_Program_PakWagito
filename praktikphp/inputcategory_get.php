@@ -1,0 +1,38 @@
+<html>
+<head>
+<title>input category</title>
+</head>
+<body bgcolor="#FFFFFF">
+
+<?php
+include 'connect.php';
+
+$id=mysqli_connect("localhost","user001","user001");
+mysqli_select_db($id,"storedb001");
+if(isset($_GET['save_button']))
+{ $StrSQL="insert into category values ('','" . $_GET['category'] . "')";
+ echo $StrSQL."<br>";
+ $result=mysqli_query($id,$StrSQL);
+ if($result)
+ printf("successfull<br>");
+ else
+ printf("error");
+}
+else
+{
+?>
+<br>
+<b>INPUT CATEGORY</b>
+<form method="GET" name="forminputcategory">
+ <table border="0">
+ <tr><td>Category</td>
+ <td><input type="text"size="20"name="category"></td></tr>
+ </table>
+ <input type="submit"name="save_button"value="SAVE">
+ <input type="reset"value="CLEAR">
+</form>
+<?php
+}
+mysqli_close($id)
+?>
+</body>

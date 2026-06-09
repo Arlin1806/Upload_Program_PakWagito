@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh While</title>
+</head>
+<body>
+    <h2>Perulangan Mundur dengan While</h2>
+    <div id="output"></div>
+
+    <script type="text/javascript">
+        let output = "";
+        let count = 5;
+
+        while (count > 0) {
+            output += "Hitung mundur: " + count + "<br>";
+            count--;
+        }
+
+        output += "Selesai!";
+        document.getElementById("output").innerHTML = output;
+    </script>
+</body>
+</html>

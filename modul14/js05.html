@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <div id="output"></div>
+
+  <script>
+    let grade = "B";
+    let result;
+
+    switch (grade) {
+      case "A":
+        result = "Excellent";
+        break;
+      case "B":
+        result = "Good";
+        break;
+      case "C":
+        result = "Average";
+        break;
+      default:
+        result = "Invalid grade";
+    }
+
+    document.getElementById("output").innerHTML = result;
+  </script>
+</body>
+</html>
